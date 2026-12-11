@@ -1,6 +1,6 @@
 streamlit
-numpy
 pandas
-scikit-learn
+scikit-learn==<your_colab_version>
+numpy==<your_colab_version>
+joblib==<your_colab_version>
 xgboost
-joblib
